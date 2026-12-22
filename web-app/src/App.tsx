@@ -1,11 +1,13 @@
+import type { ReactElement } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
-import { Layout } from './components/Layout'
-import { HomePage } from './pages/HomePage'
-import { GamePage } from './pages/GamePage'
-import { RecordsPage } from './pages/RecordsPage'
-import { RecordDetailPage } from './pages/RecordDetailPage'
 
-export function App(): JSX.Element {
+import { Layout } from './components/Layout'
+import { GamePage } from './pages/GamePage'
+import { HomePage } from './pages/HomePage'
+import { RecordDetailPage } from './pages/RecordDetailPage'
+import { RecordsPage } from './pages/RecordsPage'
+
+export function App(): ReactElement {
   return (
     <BrowserRouter>
       <Layout>

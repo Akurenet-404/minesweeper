@@ -1,4 +1,5 @@
-export function RecordsPage(): JSX.Element {
+import type { ReactElement } from 'react'
+export function RecordsPage(): ReactElement {
   return (
     <div>
       <h1>Рекорды</h1>

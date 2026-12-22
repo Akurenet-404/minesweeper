@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react'
 export interface StatusPanelProps {
   readonly time: number
   readonly minesLeft: number
@@ -10,7 +11,7 @@ export function StatusPanel({
   minesLeft,
   status = 'idle',
   onNewGame
-}: StatusPanelProps): JSX.Element {
+}: StatusPanelProps): ReactElement {
   return (
     <div>
       StatusPanel: ⏱ {time}s, 💣 {minesLeft}, статус: {status}

@@ -1,7 +1,8 @@
-import { useParams } from 'react-router-dom'
 import { GameBoard, StatusPanel, Button } from '@minesweeper/ui-library'
+import type { ReactElement } from 'react'
+import { useParams } from 'react-router-dom'
 
-export function GamePage(): JSX.Element {
+export function GamePage(): ReactElement {
   const { difficulty } = useParams()
   const rows = difficulty === 'large' ? 16 : 9
   const cols = difficulty === 'large' ? 16 : 9

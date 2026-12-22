@@ -35,7 +35,7 @@ web-app/
 │ │ ├── GamePage.tsx
 │ │ ├── RecordsPage.tsx
 │ │ ├── RecordDetailPage.tsx
-│ │ └── NotFoundPage.tsx
+│ │ 
 │ ├── components/
 │ │ ├── Layout.tsx
 │ │ └── NavBar.tsx
@@ -94,3 +94,9 @@ web-app/
 | `/game/:difficulty` | GamePage | Игра с параметром сложности |
 | `/records` | RecordsPage | Таблица рекордов |
 | `/records/:id` | RecordDetailPage | Детали рекорда |
+## 5. Скриншоты
+
+![Главная страница](screenshot/Main.png)
+![Игровой экран](screenshot/small.png)
+![Игровой экран_2](screenshot/large.png)
+![Рекорды](screenshot/records.png)

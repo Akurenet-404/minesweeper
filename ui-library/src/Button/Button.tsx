@@ -1,3 +1,4 @@
+import type { ReactElement } from 'react'
 import type { ReactNode } from 'react'
 
 export type ButtonVariant = 'primary' | 'ghost' | 'danger'
@@ -17,7 +18,7 @@ export function Button({
   variant = 'primary',
   size = 'md',
   disabled = false
-}: ButtonProps): JSX.Element {
+}: ButtonProps): ReactElement {
   return (
     <button
       type="button"

@@ -1,7 +1,8 @@
-import { Link } from 'react-router-dom'
 import { Button } from '@minesweeper/ui-library'
+import type { ReactElement } from 'react'
+import { Link } from 'react-router-dom'
 
-export function HomePage(): JSX.Element {
+export function HomePage(): ReactElement {
   return (
     <div>
       <h1>Сапёр</h1>
