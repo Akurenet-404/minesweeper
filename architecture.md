@@ -83,7 +83,6 @@ web-app/
 - **GamePage** — игровой экран (использует `GameBoard`, `StatusPanel`).
 - **RecordsPage** — таблица рекордов.
 - **RecordDetailPage** — детали рекорда по id.
-- **NotFoundPage** — 404.
 
 ## 4. Роутинг
 
@@ -96,7 +95,7 @@ web-app/
 | `/records/:id` | RecordDetailPage | Детали рекорда |
 ## 5. Скриншоты
 
-![Главная страница](screenshot/Main.png)
-![Игровой экран](screenshot/small.png)
-![Игровой экран_2](screenshot/large.png)
-![Рекорды](screenshot/records.png)
+![Главная страница](screenshot/Main.PNG)
+![Игровой экран](screenshot/small.PNG)
+![Игровой экран_2](screenshot/large.PNG)
+![Рекорды](screenshot/records.PNG)
