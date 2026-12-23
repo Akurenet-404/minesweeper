@@ -92,4 +92,3 @@ web-app/
 | `/records` | RecordsPage |
 | `/records/:id` | RecordDetailPage |
 
-## 5. Использование библиотеки
