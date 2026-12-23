@@ -21,3 +21,11 @@ cd ../web-app
 npm install
 npm run dev
 ```
+## Скриншоты
+
+![Главная](screenshot/Main.png)
+![Игровой экран](screenshot/small.png)
+![Игровой экран 2](screenshot/large.png)
+![Рекорды](screenshot/records.png)
+![Игра](screenshot/game.png)
+![Поражение](screenshot/lose.png)
