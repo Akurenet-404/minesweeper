@@ -13,7 +13,7 @@ npm run dev
 
 ## Скриншоты
 
-![Главная страница](screenshot /Main.PNG)
-![Игровой экран](screenshot /small.PNG)
-![Игровой экран_2](screenshot /large.PNG)
-![Рекорды](screenshot /records.PNG)
+![Главная страница](screenshot/Main.PNG)
+![Игровой экран](screenshot/small.PNG)
+![Игровой экран_2](screenshot/large.PNG)
+![Рекорды](screenshot/records.PNG)
