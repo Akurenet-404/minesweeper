@@ -33,4 +33,3 @@ npm run dev
 ![Рекорды](screenshot/records.png)
 ![Игра](screenshot/game.png)
 ![Поражение](screenshot/lose.png)
->>>>>>> ba0ff77 (Lab 6: fix structure, README, mvp)
