@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# minesweeper
-# minesweeper
-=======
 # Minesweeper Coursework
 
 MVP приложения «Сапёр»: два пакета — `ui-library` и `web-app`.
