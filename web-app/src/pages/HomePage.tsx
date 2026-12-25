@@ -1,6 +1,7 @@
 import { Button } from '@minesweeper/ui-library'
-import type { ReactElement } from 'react'
 import { Link } from 'react-router-dom'
+
+import type { ReactElement } from 'react'
 
 export function HomePage(): ReactElement {
   return (

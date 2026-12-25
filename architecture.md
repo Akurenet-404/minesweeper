@@ -55,18 +55,29 @@ web-app/
 |---|---|---|
 | react | ^19.3.0 | UI-библиотека |
 | react-dom | ^19.3.0 | Рендер React в DOM |
-| react-router-dom | ^6.22.0 | Роутинг |
-| typescript | ^5.4.0 | Типизация |
-| vite | ^5.2.0 | Сборка и dev-сервер |
-| @vitejs/plugin-react | ^4.2.0 | Vite-плагин для React |
-| jest | ^30.0.0 | Тесты |
-| ts-jest | ^29.1.0 | Jest + TypeScript |
-| @testing-library/react | ^14.2.0 | Тесты React-компонентов |
-| @testing-library/jest-dom | ^6.4.0 | Матчеры DOM |
-| eslint | ^9.0.0 | Линтер |
-| typescript-eslint | ^8.0.0 | ESLint для TS |
-| eslint-plugin-react | ^7.34.0 | ESLint для React |
-| globals | ^15.0.0 | Глобальные переменные ESLint |
+| react-router-dom | ^7.0.0 | Роутинг |
+| typescript | ~5.9.3 | Типизация |
+| vite | ^7.1.11 | Сборка и dev-сервер |
+| @vitejs/plugin-react | ^5.0.4 | Vite-плагин для React |
+| jest | ^30.2.0 | Тесты |
+| ts-jest | ^29.4.5 | Jest + TypeScript |
+| @testing-library/react | ^16.3.0 | Тесты React-компонентов |
+| @testing-library/jest-dom | ~6.9.1 | Матчеры DOM |
+| @testing-library/user-event | ^14.6.1 | Симуляция действий пользователя |
+| eslint | ^9.36.0 | Линтер |
+| @eslint/js | ^9.36.0 | Базовые правила ESLint |
+| typescript-eslint | ^8.45.0 | ESLint для TS |
+| eslint-plugin-react | ^7.37.5 | ESLint для React |
+| eslint-plugin-react-hooks | ^7.1.1 | ESLint для React Hooks |
+| eslint-plugin-react-refresh | ^0.5.7 | ESLint для React Refresh |
+| eslint-plugin-import | ^2.32.0 | ESLint для импортов |
+| globals | ^17.13.0 | Глобальные переменные ESLint |
+| identity-obj-proxy | ^3.0.0 | Мок CSS-импортов в Jest |
+| jest-environment-jsdom | ^30.2.0 | jsdom-окружение для Jest |
+| @types/jest | ^30.0.0 | Типы Jest |
+| @types/node | ^26.6.4 | Типы Node |
+| @types/react | ^19.3.0 | Типы React |
+| @types/react-dom | ^19.3.0 | Типы React DOM |
 
 ## 3. Разрабатываемые компоненты
 

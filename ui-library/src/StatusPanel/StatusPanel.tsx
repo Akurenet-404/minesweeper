@@ -1,4 +1,5 @@
 import type { ReactElement } from 'react'
+
 export interface StatusPanelProps {
   readonly time: number
   readonly minesLeft: number

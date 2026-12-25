@@ -1,4 +1,5 @@
 import type { ReactElement } from 'react'
+
 export interface GameBoardProps {
   readonly rows: number
   readonly cols: number

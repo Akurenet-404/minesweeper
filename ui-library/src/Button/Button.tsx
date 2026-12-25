@@ -2,6 +2,7 @@ import type { ReactElement } from 'react'
 import type { ReactNode } from 'react'
 
 export type ButtonVariant = 'primary' | 'ghost' | 'danger'
+
 export type ButtonSize = 'sm' | 'md' | 'lg'
 
 export interface ButtonProps {

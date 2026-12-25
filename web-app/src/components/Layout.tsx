@@ -1,7 +1,7 @@
+import { NavBar } from './NavBar'
+
 import type { ReactElement } from 'react'
 import type { ReactNode } from 'react'
-
-import { NavBar } from './NavBar'
 
 export interface LayoutProps {
   readonly children: ReactNode
