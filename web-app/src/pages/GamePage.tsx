@@ -1,6 +1,7 @@
 import { GameBoard, StatusPanel, Button } from '@minesweeper/ui-library'
-import type { ReactElement } from 'react'
 import { useParams } from 'react-router-dom'
+
+import type { ReactElement } from 'react'
 
 export function GamePage(): ReactElement {
   const { difficulty } = useParams()

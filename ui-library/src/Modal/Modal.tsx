@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import type { ReactElement } from 'react'
+
 export interface ModalProps {
   readonly open: boolean
   readonly children: ReactNode

@@ -1,4 +1,3 @@
-import type { ReactElement } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 import { Layout } from './components/Layout'
@@ -6,6 +5,8 @@ import { GamePage } from './pages/GamePage'
 import { HomePage } from './pages/HomePage'
 import { RecordDetailPage } from './pages/RecordDetailPage'
 import { RecordsPage } from './pages/RecordsPage'
+
+import type { ReactElement } from 'react'
 
 export function App(): ReactElement {
   return (

@@ -1,4 +1,5 @@
 import type { ReactElement } from 'react'
+
 export function RecordsPage(): ReactElement {
   return (
     <div>
