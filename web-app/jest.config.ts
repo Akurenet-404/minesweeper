@@ -9,6 +9,7 @@ const config: Config = {
     '^@minesweeper/ui-library$': '<rootDir>/../ui-library/src/index.ts'
   },
   setupFilesAfterEnv: ['<rootDir>/src/setupTests.ts']
+  
 }
 
 export default config
